@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.9](https://github.com/openCoreEMR/oce-module-sinch-conversations/compare/1.3.8...1.3.9) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** bump the production group with 4 updates ([ce7e7a1](https://github.com/openCoreEMR/oce-module-sinch-conversations/commit/ce7e7a19ff47cf495428cdd197b05ab0574be4c0))
+
 ## [1.3.8](https://github.com/openCoreEMR/oce-module-sinch-conversations/compare/1.3.7...1.3.8) (2026-12-10)
 
 
