@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{ 'OpenCoreEMR Sinch Conversations Settings'|xlt }}</title>
-    <link rel="stylesheet" href="{{ webroot }}/public/assets/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="{{ webroot }}/public/assets/bootstrap/dist/css/bootstrap.min.css?v={{ assetVersion|attr_url }}">
     <style>
         body {
             padding: 20px;
@@ -338,7 +338,7 @@
         </div>
     </div>
 
-    <script src="{{ webroot }}/public/assets/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="{{ webroot }}/public/assets/bootstrap/dist/js/bootstrap.bundle.min.js?v={{ assetVersion|attr_url }}"></script>
     <script>
         document.getElementById('test-connection-btn').addEventListener('click', function() {
             const btn = this;
