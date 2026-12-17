@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.3.10](https://github.com/openCoreEMR/oce-module-sinch-conversations/compare/1.3.9...1.3.10) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** bump guzzlehttp/guzzle ([4e22b41](https://github.com/openCoreEMR/oce-module-sinch-conversations/commit/4e22b413c93af225b54ea04bf83a1781dc13d028))
+* **deps:** bump the production group with 4 updates ([2dfad4a](https://github.com/openCoreEMR/oce-module-sinch-conversations/commit/2dfad4a09e2d95785aa191051418e660c84519e1))
+
 ## [1.3.9](https://github.com/openCoreEMR/oce-module-sinch-conversations/compare/1.3.8...1.3.9) (2026-12-14)
 
 
