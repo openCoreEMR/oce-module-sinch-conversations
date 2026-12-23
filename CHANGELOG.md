@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.3.11](https://github.com/openCoreEMR/oce-module-sinch-conversations/compare/1.3.10...1.3.11) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** bump twig/twig from 3.31.1 to 3.32.0 in the production group ([812c934](https://github.com/openCoreEMR/oce-module-sinch-conversations/commit/812c934a4d90ce107fc429e21d633ed257000b07))
+* **deps:** bump twig/twig from 3.32.0 to 3.32.1 in the production group ([81796c0](https://github.com/openCoreEMR/oce-module-sinch-conversations/commit/81796c09ae94130e87266c8baea979f0a13afd47))
+
 ## [1.3.10](https://github.com/openCoreEMR/oce-module-sinch-conversations/compare/1.3.9...1.3.10) (2026-12-17)
 
 
