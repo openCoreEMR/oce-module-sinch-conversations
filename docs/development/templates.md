@@ -61,16 +61,17 @@ Available in all templates:
 - ~~`https://unpkg.com/...`~~
 - ~~`https://maxcdn.bootstrapcdn.com/...`~~
 
-**ALWAYS use OpenEMR's built-in assets:**
+**ALWAYS use OpenEMR's built-in assets.** Include the asset version so browsers fetch the new
+files after an OpenEMR upgrade.
 ```twig
 {# Bootstrap CSS #}
-<link rel="stylesheet" href="{{ webroot }}/public/assets/bootstrap/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="{{ webroot }}/public/assets/bootstrap/dist/css/bootstrap.min.css?v={{ assetVersion|attr_url }}">
 
 {# Bootstrap JS #}
-<script src="{{ webroot }}/public/assets/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script src="{{ webroot }}/public/assets/bootstrap/dist/js/bootstrap.bundle.min.js?v={{ assetVersion|attr_url }}"></script>
 
 {# jQuery (if needed) #}
-<script src="{{ webroot }}/public/assets/jquery/dist/jquery.min.js"></script>
+<script src="{{ webroot }}/public/assets/jquery/dist/jquery.min.js?v={{ assetVersion|attr_url }}"></script>
 ```
 
 **Why no CDNs?**
